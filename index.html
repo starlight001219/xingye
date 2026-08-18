@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>星夜の浪漫 · 传送门</title>
+  <!-- 微信/浏览器内自动跳转：JS 优先，meta refresh 兜底 -->
+  <meta http-equiv="refresh" content="1;url=https://6d03ca15.r12.cpolar.top">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(ellipse at 70% 20%, #1e1b4b 0%, #0f0c29 100%);
+      font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #fff;
+    }
+    .card {
+      text-align: center;
+      padding: 2.5rem 3rem;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      max-width: 90%;
+    }
+    .star { font-size: 2.6rem; animation: twinkle 1.5s ease-in-out infinite; }
+    @keyframes twinkle {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(1.15); }
+    }
+    h1 { font-size: 1.4rem; margin: 1rem 0 0.5rem; letter-spacing: 2px; }
+    p { font-size: 0.9rem; color: rgba(255, 255, 255, 0.65); }
+    .dots::after {
+      content: "...";
+      animation: dots 1.2s steps(4, end) infinite;
+    }
+    @keyframes dots { 0% { content: ""; } 25% { content: "."; } 50% { content: ".."; } 75% { content: "..."; } }
+    a.manual {
+      display: inline-block;
+      margin-top: 1.2rem;
+      padding: 8px 20px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 999px;
+      color: #c4b5fd;
+      font-size: 0.85rem;
+      text-decoration: none;
+    }
+    a.manual:hover { background: rgba(255, 255, 255, 0.08); }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="star">✨</div>
+    <h1>星夜の浪漫</h1>
+    <p>正在为你打开<span class="dots"></span></p>
+    <a class="manual" href="https://6d03ca15.r12.cpolar.top">如果没有自动跳转，请点击这里</a>
+  </div>
+  <script>
+    // 立即跳转，避免历史记录里留下跳转页
+    window.location.replace('https://6d03ca15.r12.cpolar.top')
+  </script>
+</body>
+</html>
